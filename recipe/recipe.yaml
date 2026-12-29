@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.11.4.20261223"
+  version: "3.11.5.20261229"
 
 package:
   name: types-markdown
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-markdown/types_markdown-${{ version }}.tar.gz
-  sha256: 5c1e604a97baf903d0fb0978eb5c4a4c87a14fc933c422d7dbd2b72795a8653a
+  sha256: 5ae0a2f507435218011cff61d6ca18145ecd635bee8890eef6c2c1ed52dbdfc9
 
 build:
   number: 0
